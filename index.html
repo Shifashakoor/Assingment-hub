@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web site created using html or css">
+    <title>Techslab it solutions</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/002.png" type="image/png">
+
+    <!-- Apple touch icon -->
+    <link rel="apple-touch-icon" href="assets/002.png">
+</head>
+<body>
+<div class="nav">
+    <div class="container">
+        <img src="assets/0.9.png" alt="Logo">
+    </div>
+    
+    <ul>
+        <li><a href="#home">home</a></li> 
+        <li><a href="#aboutus">about</a></li>
+        <li><a href="#portfolio">portfolio</a></li>
+        <li><a href="#services">services</a></li>
+        <li><a href="#contact us">contact us</a></li>
+    </ul>
+</div>
+<div class="home-container" id="home">
+        
+   <img src="assets/10.png" alt="">
+<h1>To make your projects to LIFE</h1>
+
+<h1>
+  Work on the 
+  <span id="text" class="highlight"></span>
+  <span class="cursor"></span>
+</h1>
+
+<script>
+  const words = [
+    "App Development",
+    "Desktop App Development",
+    "Web Development",
+    "UI/UX Design"
+  ];
+
+  let wordIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+  const textElement = document.getElementById("text");
+
+  function typeEffect() {
+    const currentWord = words[wordIndex];
+
+    if (!isDeleting) {
+      textElement.textContent = currentWord.substring(0, charIndex++);
+      if (charIndex > currentWord.length) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1000);
+        return;
+      }
+    } else {
+      textElement.textContent = currentWord.substring(0, charIndex--);
+      if (charIndex < 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+      }
+    }
+
+    setTimeout(typeEffect, isDeleting ? 50 : 100);
+  }
+
+  typeEffect();
+</script>
+</div>
+<div class="container" id="aboutus">
+  <h1 class="about_h1__F6CId">About us</h1>
+  <div><div class="about_card__6nR7h">we interact proactively with our customers to give them exposure to the most significant resources and 
+    solutions to market worries related to IT. We satisfy our clients' primary interests while maintaining a strong edge in the marketplace. Our fundamental principles serve as 
+    a roadmap for helping our clients in every step of their IT business journey.
+  </div>
+</div>
+</div>
+<div class="container" id="portfolio">
+
+  <h1>Portfolio</h1>
+
+  <div class="portfolio-grid">
+
+    <div>
+      <a href="https://shoaib900.github.io/SRPortfolio/" target="_blank">
+        <img src="assets/0.1.png" alt="Portfolio Project 1">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://shoaib900.github.io/storifyme/" target="_blank">
+        <img src="assets/0.2.png" alt="Portfolio Project 2">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://shoaib900.github.io/email_signature_01/" target="_blank">
+        <img src="assets/0.3.png" alt="Email Signature Project">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://shoaib900.github.io/email_template_01/" target="_blank">
+        <img src="assets/0.4.png" alt="Email Template Project">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://shoaib900.github.io/mediplus123/" target="_blank">
+        <img src="assets/0.5.png" alt="MediPlus Project">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://ipctool.com/" target="_blank">
+        <img src="assets/0.6.png" alt="IPC Tool Project">
+      </a>
+    </div>
+
+    <div>
+      <a href="https://shoaib900.github.io/SHsystems/" target="_blank">
+        <img src="assets/0.7.png" alt="SH Systems Project">
+      </a>
+    </div>
+
+  </div>
+
+</div>
+<!-- Services Section -->
+<section id="services">
+    <h1>Services</h1>
+
+    <div class="services-container">
+
+        <!-- Left Side Image -->
+        <div class="services-image">
+            <img src="assets/0.8.png" alt="services image">
+        </div>
+
+        <!-- Right Side Content -->
+        <div class="services-content">
+
+            <div class="service-item">
+                <h3>Web & App Development</h3>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 95%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>UI/UX Design</h3>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>Graphics Designing</h3>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>Video Editing</h3>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>SEO Specialization</h3>
+                <div class="progress">
+                    <div class="progress-bar seo" style="width: 80%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>Python Development</h3>
+                <div class="progress">
+                    <div class="progress-bar python" style="width: 70%"></div>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <h3>AI Projects</h3>
+                <div class="progress">
+                    <div class="progress-bar ai" style="width: 50%"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<div class="container">
+
+<h1 class="team-heading">Our Team</h1>
+
+<div class="team-wrapper">
+
+    <!-- CEO -->
+    <div class="team-card">
+        <img src="assets/11.jpg" alt="CEO">
+        <div>
+            <h5>SHOAIB RAZA (CEO)</h5>
+            <p>I have a goal to satisfy our clients and their requirements. I will always prioritize clients and fulfill their needs. I am grateful for you to be here.</p>
+        </div>
+    </div>
+
+    <!-- Sales Executive -->
+    <div class="team-card">
+        <img src="assets/16.jpg" alt="Sales Executive">
+        <div>
+            <h5>RIDA MAKNOON (Sales Executive)</h5>
+            <p>My aim is to gather client requirements and fulfill them professionally. I am happy to look after your projects and provide reliable work.</p>
+        </div>
+    </div>
+
+    <!-- Graphic Designer -->
+    <div class="team-card">
+        <img src="assets/15.jpg" alt="Graphic Designer">
+        <div>
+            <h5>RAFAQAT ALI (Graphic Designer)</h5>
+            <p>I will create logos, edit videos, and design graphics that bring your website or video to life.</p>
+        </div>
+    </div>
+
+    <!-- SEO Specialist -->
+    <div class="team-card">
+        <img src="assets/14.jpg" alt="SEO Specialist">
+        <div>
+            <h5>HAIDER ALI (SEO Specialist)</h5>
+            <p>If you want your website to rank at the top, I am here to help boost your site to first position.</p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+<section id="contactus">
+    <div class="container">
+        <h1 class="contact-heading">CONTACT US</h1>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Enter username">
+            <input type="email" placeholder="Enter email">
+            <textarea placeholder="Enter message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+<footer class="footer">
+  <div class="footer-top container">
+    <div class="footer-row">
+      <!-- Links Card -->
+      <div class="footer-card">
+        <h2 class="footer-title">LINKS</h2>
+        <a href="#" class="footer-link">HOME</a>
+        <a href="#" class="footer-link">ABOUT</a>
+        <a href="#" class="footer-link">PORTFOLIO</a>
+        <a href="#" class="footer-link">SERVICES</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+
+      <!-- Address Card -->
+      <div class="footer-card">
+        <h2 class="footer-title">ADDRESS</h2>
+        <p>
+          Street #01 Meher Town near Madina Garden Jaranwala, Punjab, Pakistan<br>
+          Phone: +92301-8844-349<br>
+          Email: techslab901@gmail.com
+        </p>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d664.5287919945364!2d73.43777826952405!3d31.32950814395404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzHCsDE5JzQ2LjIiTiA3M8KwMjYnMTguMyJF!5e1!3m2!1sen!2s!4v1714188658013!5m2!1sen!2s" 
+          width="100%" 
+          height="200" 
+          style="border:0;" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    © 2026 TechSlab
+  </div>
+</footer>
+</body>
+</html>
